@@ -1,4 +1,4 @@
-<p align="center"><img src="logo.png" width="120" alt="Mogub"></p>
+<p align="center"><img src="orbe.webp" width="180" alt="Orbe de Mogub"></p>
 
 <h1 align="center">MOGUB</h1>
 <p align="center"><b>Toda tu IA, en tu equipo.</b></p>
