@@ -1,7 +1,10 @@
-<p align="center"><img src="orbe.webp" width="180" alt="Orbe de Mogub"></p>
-
-<h1 align="center">MOGUB</h1>
-<p align="center"><b>Toda tu IA, en tu equipo.</b></p>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="banner-oscuro.webp">
+    <source media="(prefers-color-scheme: light)" srcset="banner-claro.webp">
+    <img src="banner-oscuro.webp" width="720" alt="MOGUB · Toda tu IA, en tu equipo.">
+  </picture>
+</p>
 
 <p align="center">
   <a href="https://mogub.app">mogub.app</a> ·
