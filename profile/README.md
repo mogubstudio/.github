@@ -5,7 +5,7 @@
 
 <p align="center">
   <a href="https://mogub.app">mogub.app</a> ·
-  <a href="https://mogub.app/central/descargar">Descargar gratis</a> ·
+  <a href="https://mogub.app/proximamente">Próximamente</a> ·
   <a href="https://mogub.app/docs/">Documentación</a> ·
   <a href="https://mogub.app/#planes">Planes</a>
 </p>
