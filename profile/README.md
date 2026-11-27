@@ -13,6 +13,12 @@
   <a href="https://mogub.app/#planes">Planes</a>
 </p>
 
+<p align="center">
+  <a href="https://mogub.app/instalar"><img alt="Instalar gratis" src="https://img.shields.io/badge/Instalar-gratis-8b6cff?style=for-the-badge"></a>
+  <a href="https://www.npmjs.com/package/@mogub/mcp"><img alt="npm @mogub/mcp" src="https://img.shields.io/npm/v/%40mogub%2Fmcp?style=for-the-badge&logo=npm&label=npm&color=cb3837"></a>
+  <a href="https://github.com/mogubstudio/mogub#conectar-por-mcp"><img alt="Servidor MCP" src="https://img.shields.io/badge/MCP-servidor-111111?style=for-the-badge&logo=modelcontextprotocol&logoColor=white"></a>
+</p>
+
 ---
 
 Mogub es un estudio de inteligencia artificial que funciona **entero en tu ordenador**. Detecta los modelos que ya tienes
