@@ -17,7 +17,6 @@
   <a href="https://mogub.app/instalar"><img alt="Instalar gratis" src="https://img.shields.io/badge/Instalar-gratis-8b6cff?style=for-the-badge"></a>
   <a href="https://www.npmjs.com/package/@mogub/mcp"><img alt="npm @mogub/mcp" src="https://img.shields.io/npm/v/%40mogub%2Fmcp?style=for-the-badge&logo=npm&label=npm&color=cb3837"></a>
   <a href="https://github.com/mogubstudio/mogub#conectar-por-mcp"><img alt="Servidor MCP" src="https://img.shields.io/badge/MCP-servidor-111111?style=for-the-badge&logo=modelcontextprotocol&logoColor=white"></a>
-  <a href="https://github.com/mogubstudio/mogub-skill"><img alt="Skill para Claude Code" src="https://img.shields.io/badge/Skill-Claude_Code-d97757?style=for-the-badge&logo=claude&logoColor=white"></a>
 </p>
 
 ---
@@ -31,8 +30,8 @@ Mogub es un estudio de inteligencia artificial que funciona **entero en tu orden
 - 🔎 **Búsqueda en internet** con fuentes citadas, sin APIs de pago.
 - 📚 **Chat con tus documentos**, **Hub de Hugging Face** y **entrenamiento** de tus propios modelos.
 - 🔌 **API compatible con OpenAI y servidor MCP** para conectar Mogub con tus otras herramientas.
-- ✳️ **[Skill para Claude Code](https://github.com/mogubstudio/mogub-skill)**: el orbe de Mogub dentro de tu propio proyecto para pedirle cambios a Claude mientras desarrollas.
+- ✳️ **Mogubs para tus proyectos**: Jaspe trabaja dentro de tu propia web con Claude Code; se añade desde la app.
 
-**Privado de verdad:** tus textos, imágenes y conversaciones no salen de tu equipo.
+**En tu equipo:** tus modelos trabajan en tu ordenador. Lo que use tu Claude se avisa en pantalla y puedes dejarlo en local.
 
 <p align="center"><img src="https://mogub.app/compartir.png" alt="Mogub · Toda tu IA, en tu equipo" width="720"></p>
