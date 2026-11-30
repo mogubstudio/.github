@@ -10,7 +10,8 @@
   <a href="https://mogub.app">mogub.app</a> ·
   <a href="https://mogub.app/instalar">Instalar gratis</a> ·
   <a href="https://mogub.app/docs/">Documentación</a> ·
-  <a href="https://mogub.app/#planes">Planes</a>
+  <a href="https://mogub.app/planes">Planes</a> ·
+  <a href="https://mogub.app/mogubs/">Los Mogubs</a>
 </p>
 
 <p align="center">
@@ -28,6 +29,8 @@ Mogub es un estudio de inteligencia artificial que funciona **entero en tu orden
 - 🎨 **Imagen, vídeo y 3D**: crear, editar, quitar fondos, animar escenas, de una imagen a un modelo 3D.
 - 🎙️ **Voz en tiempo real**: habla con el orbe y te responde al momento, en español.
 - 🔎 **Búsqueda en internet** con fuentes citadas, sin APIs de pago.
+- 🫧 **Brainmap**, tu segundo cerebro: pregunta a lo que has guardado.
+- 🟣 **Los Mogubs**: uno experto en cada cosa, y [Ópalo](https://mogub.app/mogubs/opalo) en tu navegador.
 - 📚 **Chat con tus documentos**, **Hub de Hugging Face** y **entrenamiento** de tus propios modelos.
 - 🔌 **API compatible con OpenAI y servidor MCP** para conectar Mogub con tus otras herramientas.
 - ✳️ **Mogubs para tus proyectos**: Jaspe trabaja dentro de tu propia web con Claude Code; se añade desde la app.
