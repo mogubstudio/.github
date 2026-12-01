@@ -38,3 +38,8 @@ Mogub es un estudio de inteligencia artificial que funciona **entero en tu orden
 **En tu equipo:** tus modelos trabajan en tu ordenador. Lo que use tu Claude se avisa en pantalla y puedes dejarlo en local.
 
 <p align="center"><img src="https://mogub.app/compartir.png" alt="Mogub · Toda tu IA, en tu equipo" width="720"></p>
+
+## Comunidad
+
+Únete al [Discord de Mogub](https://discord.gg/Dn2uQ8taaf): ayuda, ideas, creaciones y un juego para coleccionar a los Mogubs.
+
