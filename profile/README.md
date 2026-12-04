@@ -22,7 +22,12 @@
 
 ---
 
-Mogub es un estudio de inteligencia artificial que funciona **entero en tu ordenador**. Detecta los modelos que ya tienes
+<h1 align="center">The Hackable OS</h1>
+
+<p align="center"><b>Un sistema operativo de Mogubs que vive en tu equipo y se deja trastear.</b><br>
+Tus modelos, tus reglas: ábrelo, pregúntale, conéctalo, entrénalo. Lo tuyo se queda en casa.</p>
+
+Mogub es un estudio de inteligencia artificial que funciona **en tu ordenador**, con su propio escritorio. Detecta los modelos que ya tienes
 (Ollama, LM Studio, Hugging Face) y te da una herramienta para cada cosa:
 
 - 🌐 **Webs y código** con vista previa y una cadena de calidad que revisa cada resultado.
