@@ -22,9 +22,9 @@
 
 ---
 
-<h1 align="center">The Hackable OS</h1>
+<h1 align="center">Tu estudio de IA, en tu equipo</h1>
 
-<p align="center"><b>Un sistema operativo de Mogubs que vive en tu equipo y se deja trastear.</b><br>
+<p align="center"><b>Un estudio de IA local para Windows, con su propio escritorio y un Mogub para cada cosa.</b><br>
 Tus modelos, tus reglas: ábrelo, pregúntale, conéctalo, entrénalo. Lo tuyo se queda en casa.</p>
 
 Mogub es un estudio de inteligencia artificial que funciona **en tu ordenador**, con su propio escritorio. Detecta los modelos que ya tienes
