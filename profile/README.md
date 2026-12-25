@@ -35,7 +35,7 @@ Mogub es un estudio de inteligencia artificial que funciona **en tu ordenador**,
 - 🎙️ **Voz en tiempo real**: habla con el orbe y te responde al momento, en español.
 - 🔎 **Búsqueda en internet** con fuentes citadas, sin APIs de pago.
 - 🫧 **Brainmap**, tu segundo cerebro: pregunta a lo que has guardado.
-- 🟣 **Los Mogubs**: uno experto en cada cosa, y [Ópalo](https://mogub.app/mogubs/opalo) en tu navegador.
+- 🟣 **Los Mogubs**: uno experto en cada cosa, y [Ópalo](https://mogub.app/mogubs/opalo), un lienzo en tu navegador.
 - 📚 **Chat con tus documentos**, **Hub de Hugging Face** y **entrenamiento** de tus propios modelos.
 - 🔌 **API compatible con OpenAI y servidor MCP** para conectar Mogub con tus otras herramientas.
 - ✳️ **Mogubs para tus proyectos**: Jaspe trabaja dentro de tu propia web con Claude Code; se añade desde la app.
@@ -46,5 +46,5 @@ Mogub es un estudio de inteligencia artificial que funciona **en tu ordenador**,
 
 ## Comunidad
 
-Únete al [Discord de Mogub](https://discord.gg/Dn2uQ8taaf): ayuda, ideas, creaciones y un juego para coleccionar a los Mogubs.
+Únete al [Discord de Mogub](https://discord.gg/7BvAKZaQjm): ayuda, ideas, creaciones y un juego para coleccionar a los Mogubs.
 
